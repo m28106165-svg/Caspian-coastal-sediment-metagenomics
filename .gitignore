@@ -1,0 +1,19 @@
+# Study input data and private/local files
+Data.xlsx
+*.Rhistory
+.RData
+.Rproj.user/
+
+# Generated analysis outputs
+Results/
+CASPIAN_TARGETED_RESULTS/
+Figure_*/
+*.xlsx
+*.csv
+*.png
+*.tif
+*.pdf
+
+# OS/editor files
+.DS_Store
+Thumbs.db
